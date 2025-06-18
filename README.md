@@ -1,4 +1,4 @@
-# 🖥️ Solveur de Programmation Linéaire Avancé
+# Solveur de Programmation Linéaire Avancé
 
 <p align="center">
   <img src="https://img.shields.io/badge/Platform-Windows-blue?style=for-the-badge&logo=windows" alt="Windows"/>
@@ -8,8 +8,14 @@
 </p>
 
 <p align="center">
-  <strong>🚀 Application de bureau Windows pour résoudre les problèmes de programmation linéaire</strong><br>
+  <strong> Application de bureau Windows pour résoudre les problèmes de programmation linéaire</strong><br>
   <em>Développée en Python avec Tkinter & CustomTkinter</em>
+</p>
+
+<p align="center">
+  <a href="https://drive.google.com/file/d/1_pgSaU6TG14vFB8ZcEdVEToY079U3rLY/view?usp=sharing">
+    <img src="https://img.shields.io/badge/⬇️_TÉLÉCHARGER-SimplexSolver.exe-brightgreen?style=for-the-badge&logo=windows&logoColor=white" alt="Télécharger"/>
+  </a>
 </p>
 
 ---
