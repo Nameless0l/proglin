@@ -1,11 +1,27 @@
-# Solveur de Programmation Linéaire Avancé
+# 🖥️ Solveur de Programmation Linéaire Avancé
+
+<p align="center">
+  <img src="https://img.shields.io/badge/Platform-Windows-blue?style=for-the-badge&logo=windows" alt="Windows"/>
+  <img src="https://img.shields.io/badge/Python-3.8+-yellow?style=for-the-badge&logo=python" alt="Python"/>
+  <img src="https://img.shields.io/badge/GUI-Tkinter%20%2F%20CustomTkinter-green?style=for-the-badge" alt="Tkinter"/>
+  <img src="https://img.shields.io/badge/Type-Desktop%20App-orange?style=for-the-badge" alt="Desktop"/>
+</p>
+
+<p align="center">
+  <strong>🚀 Application de bureau Windows pour résoudre les problèmes de programmation linéaire</strong><br>
+  <em>Développée en Python avec Tkinter & CustomTkinter</em>
+</p>
+
+---
+
 ![alt text](image.png)
 ![alt text](image-1.png)
 
 ![alt text](image-2.png)
 
 ![alt text](image-3.png)
-Bienvenue dans le Solveur de Programmation Linéaire Avancé. Ce projet universitaire est une application de bureau complète, conçue pour résoudre les problèmes de programmation linéaire (PL) en utilisant diverses méthodes. Il offre à la fois une interface en ligne de commande (CLI) interactive et une interface utilisateur graphique (GUI) moderne et riche en fonctionnalités pour une expérience utilisateur optimale.
+
+Bienvenue dans le **Solveur de Programmation Linéaire Avancé**. Ce projet universitaire est une **application de bureau Windows** complète, développée avec **Tkinter/CustomTkinter**, conçue pour résoudre les problèmes de programmation linéaire (PL) en utilisant diverses méthodes. Il offre à la fois une interface en ligne de commande (CLI) interactive et une interface utilisateur graphique (GUI) moderne et riche en fonctionnalités pour une expérience utilisateur optimale.
 
 <!-- Insérer ici une capture d'écran ou un GIF de l'application en action -->
 <!-- Exemple : <p align="center"><img src="demo.gif" alt="Démo du Solveur Simplexe"></p> -->
